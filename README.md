@@ -1,6 +1,6 @@
 # Steel Front: Tank Arena
 
-Two-player online tank duel built with C++17, SFML 3.1, and CMake.
+A university coursework project: a two-player online tank duel built with C++17, SFML 3.1, and CMake.
 
 ## Build in Visual Studio
 
