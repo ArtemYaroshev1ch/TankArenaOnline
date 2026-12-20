@@ -1,0 +1,9 @@
+out/
+build/
+.vs/
+.vscode/
+.cache/
+CMakeUserPresets.json
+*.user
+*.suo
+*.log
